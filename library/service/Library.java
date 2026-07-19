@@ -105,6 +105,5 @@ public class Library {
                 break;
             }
         }
-    }
-    sc.close();
+    }    
 }
